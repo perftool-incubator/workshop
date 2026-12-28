@@ -112,8 +112,6 @@ An optional config JSON file can be provided via `--config` to set container met
 | `ports` | array of integers | Port numbers to expose (1--65536) |
 | `labels` | array of strings | Container labels |
 
-Example config files are available in the [configs](configs/) directory.
-
 ## Parameter Substitution
 
 The `--param key=value` flag performs string substitution across userenv, requirements, and config files. Every occurrence of `key` in the JSON definitions is replaced with `value`. Multiple `--param` flags can be specified.

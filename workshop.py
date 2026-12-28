@@ -344,7 +344,7 @@ def parse_proj(proj_str):
 
 def load_and_validate_json(filepath, schema_path, file_type):
     """Load a JSON file and validate against schema. Exit on failure."""
-    log(logging.INFO, "importing JSON...", 1 if file_type != 'registries' else 1)
+    log(logging.INFO, "importing JSON...", 1)
 
     json_obj, err_msg = load_json_file(filepath)
     if json_obj is None:
@@ -404,7 +404,7 @@ def resolve_requirements(all_requirements, userenv_name):
                 if name == userenv_name:
                     userenv_idx = i
 
-            if ue['name'] == 'default':
+            if 'default' in names:
                 userenv_default_idx = i
 
         if userenv_idx == -1:
